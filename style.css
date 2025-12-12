@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+  color: #fff;
+  font-family: sans-serif;
+}
+
+#start {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+#c {
+  background: radial-gradient(circle at top left, #1a1a2e, #050509);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.15);
+}
